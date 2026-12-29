@@ -11,12 +11,12 @@ export const site = {
   name: 'Karan Prajapat',
   first: 'Karan',
   last: 'Prajapat',
-  status: 'Open to Flutter & mobile roles · remote or on-site',
-  lead: 'Flutter & mobile developer. I build apps for iOS and Android that see, track and sync: on-device computer vision, real-time networking, and the polish that makes them feel native.',
-  leadBone: `role: flutter developer
-core: flutter, dart, riverpod, mvvm
-also: c++, python, typescript, three.js
-ships_to: ios, android, macos, web
+  status: 'Software engineer & UI/UX designer · open to roles',
+  lead: 'I design and build products end to end: Flutter apps on the App Store and Google Play, web platforms for payroll and sales, and AI agents that do real work.',
+  leadBone: `role: software engineer, ui/ux
+mobile: flutter, swift, kotlin
+web: react, typescript, laravel, python
+ships_to: ios, android, web
 based_in: jodhpur, india`,
   hint: 'Move your cursor over any text to x-ray it.',
   email: profile.email,
@@ -47,7 +47,7 @@ budget: 16ms a frame`,
   },
   {
     title: 'Intelligence on the device',
-    text: 'TFLite models and classic vision running on the phone itself: tracking a ball or a marble frame by frame, with no server in the loop.',
+    text: 'TFLite models and classic vision running on the phone itself: tracking a ball frame by frame, with no server in the loop.',
     bone: `inference: tflite_flutter
 vision: per-frame detection
 privacy: footage never leaves the phone`,
@@ -102,53 +102,6 @@ gaps: interpolated when the ball is lost`,
     ],
   },
   {
-    id: 'trajectory',
-    repo: 'object_trajectory_tracking',
-    title: 'Object Trajectory Tracking',
-    meta: 'Record, detect and replay the path of a moving object',
-    lead: 'Film a marble rolling, falling or bouncing. The app finds it in every frame and draws the exact path it travelled back over the footage.',
-    bone: `stages: record → process → visualize
-detect: dark + circular, per frame
-points: (x, y, t) per frame
-replay: path grows with playback
-layout: feature-based mvvm`,
-    wins: [
-      'Record, process and visualize are separate stages, so the detector can be swapped without touching playback.',
-      'Each detected centre is time-stamped, ready for velocity and acceleration overlays.',
-      'The replay builds the line in sync with the video, so you see exactly where the object went.',
-    ],
-    stack: 'Flutter, Dart, Swift, Kotlin, C++, CustomPainter, MVVM',
-    stage: 'trajectory',
-    tags: [
-      { label: 'frame 0', u: 0.14, v: 0.2 },
-      { label: 'path', u: 0.78, v: 0.82, hot: true },
-    ],
-  },
-  {
-    id: 'lan',
-    repo: 'lan_api_tool',
-    title: 'LAN API Tool',
-    meta: 'A Postman-style API client that syncs across devices on your network',
-    lead: 'Send requests from one machine, see them on the next. Devices find each other over mDNS and keep request history in sync over TCP.',
-    bone: `client: dio (get, post, put, delete)
-storage: hive, local history
-discover: mdns on the lan
-sync: tcp sockets, real time
-state: riverpod`,
-    wins: [
-      'Zero-config discovery: devices on the same network appear on their own.',
-      'Request history persists locally, so it works offline and syncs when peers return.',
-      'Desktop-first Flutter build for macOS and Windows.',
-    ],
-    stack: 'Flutter Desktop, Dart, Dio, Hive, Riverpod, mDNS, TCP sockets',
-    stage: 'lan',
-    tags: [
-      { label: 'macOS', u: 0.22, v: 0.45 },
-      { label: 'Windows', u: 0.8, v: 0.86 },
-      { label: 'synced', u: 0.5, v: 0.08, hot: true },
-    ],
-  },
-  {
     id: 'ludo',
     repo: 'ludo-multiplayer',
     title: 'Ludo Multiplayer',
@@ -171,12 +124,12 @@ rules: dice, captures, home column, win`,
 export const journey = [
   {
     period: '2024 — now',
-    role: 'Flutter Developer',
+    role: 'Software Engineer',
     org: 'Product work',
     detail:
-      'Building and maintaining production Flutter apps end to end: architecture, state management, API integration and release. On the side, on-device vision apps like Shot Tracing and Object Trajectory Tracking.',
-    bone: `stack: flutter, riverpod, firebase
-own: architecture → store release`,
+      'Production Flutter apps from interface design to store release, and more and more of the web behind them: payroll platforms, AI agent products and research tools.',
+    bone: `stack: flutter, react, laravel, python
+own: design → build → release`,
   },
   {
     period: '2023 — 2024',
@@ -199,7 +152,7 @@ first: shipped mobile projects`,
     period: 'Next',
     role: 'Your team?',
     org: 'Open to roles',
-    detail: 'Looking for a team that ships mobile products people use every day, and cares how they feel in the hand.',
+    detail: 'Looking for a team that ships products people use every day, and cares how they feel to use.',
     bone: `looking_for: product team
 remote: yes`,
   },

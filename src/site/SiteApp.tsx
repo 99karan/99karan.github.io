@@ -3,6 +3,7 @@ import { RepoCity } from './city/RepoCity';
 import { chapters, contact, journey, manifesto, principles, site } from './content';
 import { Field } from './Field';
 import { useTheme } from './hooks';
+import { Design, Products } from './Work';
 import { Stage } from './Stage';
 import { Xray } from './Xray';
 import './site.css';
@@ -46,11 +47,14 @@ function Bar() {
           {site.name}
         </a>
         <nav className="bar__nav" aria-label="Primary">
-          <a className="bar__link bar__link--wide" href="#city">
-            City
-          </a>
           <a className="bar__link bar__link--wide" href="#work">
             Work
+          </a>
+          <a className="bar__link bar__link--wide" href="#design">
+            Design
+          </a>
+          <a className="bar__link bar__link--wide" href="#city">
+            City
           </a>
           <a className="bar__link bar__link--wide" href="#journey">
             Journey
@@ -85,11 +89,11 @@ function Hero() {
           <p className="hero__lead">{site.lead}</p>
         </Xray>
         <div className="hero__actions">
-          <a className="btn btn--solid" href="#city">
-            Walk the repo city
-          </a>
-          <a className="btn" href="#work">
+          <a className="btn btn--solid" href="#work">
             See the work
+          </a>
+          <a className="btn" href="#city">
+            Walk the repo city
           </a>
           <a className="btn btn--ghost" href={site.resume} download>
             Download résumé
@@ -162,16 +166,16 @@ function Principles() {
   );
 }
 
-function Work() {
+function SideBuilds() {
   return (
-    <section className="work" id="work" aria-labelledby="work-title">
+    <section className="work" id="side-builds" aria-labelledby="work-title">
       <div className="wrap">
         <Xray className="work-intro">
-          <p className="eyebrow">Case studies</p>
+          <p className="eyebrow">Open source</p>
           <h2 className="section-title" id="work-title">
-            Four builds, end to end.
+            Side builds you can read.
           </h2>
-          <p className="section-lead">What each one does, how it's built, and the decisions that made it work. Each one is a building in the city above.</p>
+          <p className="section-lead">Personal projects with public code. Each one is a building in the city above.</p>
         </Xray>
       </div>
       {chapters.map((c, i) => (
@@ -252,7 +256,6 @@ function Contact() {
     <section className="contact" id="contact" aria-labelledby="contact-title">
       <div className="wrap">
         <Xray bone={`status: open to roles
-reply: within a day
 where: ${site.location.toLowerCase()}`}>
           <h2 className="contact__title" id="contact-title">
             {contact.title}
@@ -304,10 +307,12 @@ export default function SiteApp() {
       <Bar />
       <main id="main">
         <Hero />
+        <Products />
+        <Design />
         <Manifesto />
         <Principles />
         <RepoCity />
-        <Work />
+        <SideBuilds />
         <Journey />
         <Contact />
       </main>

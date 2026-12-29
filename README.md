@@ -25,6 +25,8 @@ out of a Flutter repo's tiers, so a young app reads as Dart, not CMake.
   source of README summaries). CI runs it before every build, and the deploy
   workflow rebuilds daily so new repos and commits appear on their own.
 - Copy lives in `src/site/content.ts`; the city in `src/site/city/`.
+- Product briefs and design decisions live in `src/site/products.ts`. Most of those
+  products have private code, so keep client names and internal details out.
 
 ## The drivable island (`/?drive`)
 

@@ -43,10 +43,10 @@ export interface Milestone {
 export const profile = {
   name: 'KARAN PRAJAPAT',
   firstName: 'Karan',
-  role: 'Flutter Developer • Software Engineer',
-  tagline: 'Building products, experimenting with technology, and turning ideas into software.',
+  role: 'Software Engineer • UI/UX Designer',
+  tagline: 'Designing and building products across mobile, web and AI.',
   location: 'India — available worldwide',
-  email: 'hello@karanprajapat.dev',
+  email: 'karans99k@gmail.com',
   resume: {
     /** Drop your PDF at public/resume/karan-prajapat-resume.pdf */
     file: './resume/karan-prajapat-resume.pdf',
@@ -54,7 +54,7 @@ export const profile = {
   },
   about: {
     heading: 'WHO AM I?',
-    body: "I'm a Flutter developer who enjoys building polished applications, working with APIs and backend systems, and exploring new areas of software development.",
+    body: "I'm a software engineer and UI/UX designer. I ship Flutter apps to both stores, build the web platforms behind business workflows, and put AI agents to work.",
     secondary:
       'I care about the small details — motion that feels right, architecture that stays readable, and interfaces that respect the person using them.',
   },
@@ -66,8 +66,8 @@ export const profile = {
 
 export const stats = [
   { value: '2+', label: 'Years Experience', note: 'Shipping production Flutter' },
-  { value: 'Flutter', label: 'Core Craft', note: 'Dart · Riverpod · MVVM' },
-  { value: 'Multiple', label: 'Projects', note: 'Apps, tools, experiments' },
+  { value: '3', label: 'Apps Published', note: 'Kai family, on the stores' },
+  { value: 'UI→API', label: 'End To End', note: 'Design, app, backend' },
   { value: '∞', label: 'Always Learning', note: 'Backend, 3D, systems' },
 ] as const;
 
@@ -80,95 +80,89 @@ export const navigation: { id: SectionId; label: string; index: string }[] = [
 ];
 
 export const skills: Skill[] = [
-  { name: 'Flutter', detail: 'Cross-platform interfaces with real polish', ring: 0, accent: '#66e0c0' },
-  { name: 'Dart', detail: 'Expressive, maintainable application logic', ring: 0, accent: '#66e0c0' },
-  { name: 'Riverpod', detail: 'Predictable, testable reactive state', ring: 0, accent: '#8ab6ff' },
-  { name: 'Firebase', detail: 'Auth, Firestore and realtime foundations', ring: 1, accent: '#ffb46a' },
-  { name: 'REST APIs', detail: 'Resilient data layers and clean contracts', ring: 1, accent: '#8ab6ff' },
-  { name: 'MVVM', detail: 'Architecture that scales past one developer', ring: 1, accent: '#66e0c0' },
-  { name: 'Python', detail: 'Automation, data work and trading experiments', ring: 1, accent: '#ffb46a' },
-  { name: 'C++', detail: 'Systems-level fundamentals and performance', ring: 2, accent: '#8ab6ff' },
-  { name: 'Three.js', detail: 'Spatial, cinematic interfaces on the web', ring: 2, accent: '#66e0c0' },
-  { name: 'Git', detail: 'Clean history, reviewable, collaborative work', ring: 2, accent: '#ffb46a' },
+  { name: 'Flutter', detail: 'Cross-platform apps shipped to both stores', ring: 0, accent: '#66e0c0' },
+  { name: 'UI/UX', detail: 'Clear flows, honest states, less on screen', ring: 0, accent: '#ffb46a' },
+  { name: 'React', detail: 'Product front ends in TypeScript', ring: 0, accent: '#8ab6ff' },
+  { name: 'Laravel', detail: 'APIs, roles and background jobs', ring: 1, accent: '#ffb46a' },
+  { name: 'Python', detail: 'FastAPI services, data and trading tools', ring: 1, accent: '#8ab6ff' },
+  { name: 'AI Agents', detail: 'LLM workflows with approvals and spend caps', ring: 1, accent: '#66e0c0' },
+  { name: 'Riverpod', detail: 'Predictable, testable reactive state', ring: 1, accent: '#ffb46a' },
+  { name: 'Swift/Kotlin', detail: 'Home-screen widgets and native bridges', ring: 2, accent: '#8ab6ff' },
+  { name: 'Firebase', detail: 'Auth, messaging and remote config', ring: 2, accent: '#66e0c0' },
+  { name: 'Three.js', detail: 'Spatial, cinematic interfaces on the web', ring: 2, accent: '#ffb46a' },
 ];
 
 export const projects: Project[] = [
   {
-    id: 'fincard',
-    title: 'FinCard',
+    id: 'kai',
+    title: 'Kai',
     index: '01',
-    tagline: 'Financial education, made tangible',
+    tagline: 'Nutrition and wellness, on both stores',
     description:
-      'A financial education and productivity application that turns money habits into something you can actually see and act on.',
+      'A nutrition, fitness and wellness companion that turns what you eat and how you move into a clear daily direction.',
     detail:
-      'FinCard breaks personal finance into short, card-sized lessons and pairs them with a lightweight tracker. Built with a Riverpod + MVVM architecture so the learning engine, tracking and sync layers stay independent and testable.',
+      'One Flutter codebase family shipping as Kai, Kai Her and Kai Thrive. My part: Cycle Sense, GLP-1 support, restaurant and menu-scan screens, onboarding, and home-screen widgets on iOS and Android.',
     highlights: [
-      'Card-based learning flow with offline-first persistence',
-      'Riverpod state layer split by feature, fully unit-testable',
-      'Firebase auth, Firestore sync and push reminders',
+      'Three published apps built by one team',
+      'Home-screen widgets in Swift and Kotlin, light and dark',
+      'Apple Health, Health Connect and subscriptions',
     ],
-    tech: ['Flutter', 'Dart', 'Riverpod', 'Firebase', 'MVVM'],
+    tech: ['Flutter', 'Riverpod', 'Swift', 'Kotlin', 'Firebase'],
     accent: '#66e0c0',
     mock: 'app',
-    github: 'https://github.com/99karan',
+    demo: 'https://play.google.com/store/apps/details?id=com.kaifit.app',
   },
   {
-    id: 'trading',
-    title: 'Algorithmic Trading',
+    id: 'phoenix-bridge',
+    title: 'Phoenix Bridge',
     index: '02',
-    tagline: 'Python trading experiments & automation',
-    description:
-      'A research playground for market data: strategy backtests, signal generation and automation scripts.',
+    tagline: 'International payroll orchestration',
+    description: 'Checks payroll data, compares what each provider returns, and requires approval before money moves.',
     detail:
-      'A set of Python notebooks and services for pulling market data, backtesting rule-based strategies and automating the boring parts. Focused on measurement — every strategy reports drawdown, exposure and hit rate before it goes anywhere near live data.',
+      'A team product. My part: file intake and simulation, variable-pay mapping, company and country management, notifications and control-tower screens.',
     highlights: [
-      'Vectorised backtesting over historical OHLCV data',
-      'Broker/data APIs wrapped behind one typed interface',
-      'Scheduled jobs with alerting and run-by-run reporting',
+      'XML, CSV and Excel intake with preview',
+      'Role-based access across companies and countries',
+      'Unavailable values are shown as unavailable, never zero',
     ],
-    tech: ['Python', 'Pandas', 'REST APIs', 'Automation'],
+    tech: ['Laravel', 'React', 'TypeScript', 'Vitest'],
     accent: '#ffb46a',
-    mock: 'terminal',
-    github: 'https://github.com/99karan',
-  },
-  {
-    id: 'spatial',
-    title: '3D Web Experiments',
-    index: '03',
-    tagline: 'Interactive Three.js studies',
-    description:
-      'A growing collection of Three.js scenes exploring depth, motion, shaders and spatial storytelling on the web.',
-    detail:
-      'Small, focused WebGL studies — custom shader materials, GPU particles, scroll-driven cinematography and post-processing. This portfolio itself came out of that practice.',
-    highlights: [
-      'React Three Fiber scene graphs with strict resource disposal',
-      'Scroll-driven camera splines and damped interpolation',
-      'Adaptive quality tiers for low-end and mobile devices',
-    ],
-    tech: ['Three.js', 'React', 'GLSL', 'GSAP'],
-    accent: '#8ab6ff',
-    mock: 'canvas',
-    github: 'https://github.com/99karan',
-    demo: 'https://99karan.github.io',
-  },
-  {
-    id: 'flutter-apps',
-    title: 'Flutter Applications',
-    index: '04',
-    tagline: 'Production mobile products',
-    description:
-      'Mobile applications built with Flutter — from API-driven product apps to internal tools and client work.',
-    detail:
-      'A body of shipped Flutter work: authentication and onboarding, REST integrations, offline caching, custom motion, and release pipelines for both Android and iOS.',
-    highlights: [
-      'Feature-first project structure with shared design system',
-      'Custom implicit/explicit animations and page transitions',
-      'CI builds, flavour configs and store release workflow',
-    ],
-    tech: ['Flutter', 'Dart', 'REST APIs', 'Firebase'],
-    accent: '#66e0c0',
     mock: 'grid',
-    github: 'https://github.com/99karan',
+  },
+  {
+    id: 'ai-workforce',
+    title: 'AI Workforce',
+    index: '03',
+    tagline: 'Sales agents that book the meeting',
+    description: 'Narrow AI agents find leads, research and email them, read replies and arrange meetings.',
+    detail:
+      'I built most of the application: agent workflows, setup, the pipeline board, meeting scheduling and its feature tests. Model calls are logged and held under a spend cap.',
+    highlights: [
+      'Approval gate before anything is sent out',
+      'Daily spend cap with per-call cost tracking',
+      'Gmail and Google Calendar integration',
+    ],
+    tech: ['Laravel', 'React', 'OpenRouter', 'Pest'],
+    accent: '#8ab6ff',
+    mock: 'terminal',
+  },
+  {
+    id: 'stock-explorer',
+    title: 'Stock Explorer',
+    index: '04',
+    tagline: 'Many sources, one plain call',
+    description: 'Researches a US stock from prices, news and social talk, then gives a Buy, Hold or Sell call.',
+    detail:
+      'I wrote most of it: React front end, FastAPI back end and the Android build, with paper trading and typo-proof ticker search. It is research, not investment advice.',
+    highlights: [
+      'A team of AI analysts studies the top three each weekday',
+      'Paper trading with per-user positions',
+      'One codebase for web and Android',
+    ],
+    tech: ['Python', 'FastAPI', 'React', 'Capacitor'],
+    accent: '#66e0c0',
+    mock: 'canvas',
+    demo: 'https://stockai.phxintel.com',
   },
 ];
 
@@ -176,11 +170,10 @@ export const milestones: Milestone[] = [
   {
     id: 'm1',
     period: '2024 — NOW',
-    role: 'Flutter Developer',
+    role: 'Software Engineer',
     org: 'Product work',
-    detail:
-      'Building and maintaining production Flutter applications end to end — architecture, state management, API integration and release.',
-    tags: ['Flutter', 'Riverpod', 'Firebase'],
+    detail: 'Flutter apps from design to store release, plus web platforms and AI agent products behind them.',
+    tags: ['Flutter', 'React', 'Laravel'],
   },
   {
     id: 'm2',
@@ -204,10 +197,9 @@ export const milestones: Milestone[] = [
     id: 'm4',
     period: 'ONGOING',
     role: 'Always Learning',
-    org: 'Backend · 3D · Systems',
-    detail:
-      'Currently going deeper into backend systems, algorithmic trading and real-time 3D on the web.',
-    tags: ['Three.js', 'Backend', 'Trading'],
+    org: 'AI · Design · 3D',
+    detail: 'Going deeper into AI agents, interface design and real-time 3D on the web.',
+    tags: ['AI Agents', 'UI/UX', 'Three.js'],
   },
 ];
 
@@ -255,20 +247,20 @@ export interface ResumeEducation {
  * Keep it to what fits on one A4 page.
  */
 export const resume = {
-  headline: 'Flutter Developer · Software Engineer',
+  headline: 'Software Engineer · UI/UX Designer',
   website: 'https://99karan.github.io',
   summary:
-    'Flutter developer with 2+ years shipping production mobile apps end to end — architecture, state management, API integration and store releases. I structure apps with Riverpod and MVVM so features stay testable as they grow, and I spend my spare cycles on backend systems, algorithmic trading and real-time 3D on the web: my portfolio is a drivable 3D island with five hand-built vehicle physics models.',
+    'Software engineer and UI/UX designer with 2+ years building products end to end. I ship Flutter apps to the App Store and Google Play, build web platforms in React, Laravel and Python, and put AI agents into real workflows. I design the interface and write the code behind it, favouring plain language, honest empty states and less on screen.',
   experience: [
     {
-      role: 'Flutter Developer',
+      role: 'Software Engineer',
       org: 'Product work',
       period: '2024 — Present',
       bullets: [
-        'Build and maintain production Flutter apps end to end: architecture, state management, API integration and release.',
-        'Structure features with Riverpod + MVVM so business logic is unit-testable and independent of the UI.',
-        'Integrate Firebase (Auth, Firestore, push) and REST services behind typed repository layers.',
-        'Own the release path: flavour configs, CI builds and Play Store / App Store submissions.',
+        'Build features across three published Flutter apps (Kai, Kai Her, Kai Thrive), with home-screen widgets in Swift and Kotlin.',
+        'Build payroll platforms in React and Laravel: file intake, simulation, roles, multi-company access and notifications.',
+        'Build AI products: sales agents with approval gates and spend caps, tender discovery, and stock research.',
+        'Design the flows and interface states, then test and release them.',
       ],
     },
     {
@@ -289,41 +281,47 @@ export const resume = {
   ] satisfies ResumeRole[],
   projects: [
     {
-      name: 'FinCard',
-      stack: 'Flutter · Riverpod · Firebase',
-      bullets: [
-        'Financial-education app: card-sized lessons paired with a lightweight money tracker.',
-        'Offline-first persistence, feature-split Riverpod state, Firestore sync and push reminders.',
-      ],
+      name: 'Kai — nutrition and wellness apps',
+      stack: 'Flutter · Riverpod · Swift · Kotlin',
+      bullets: ['Cycle Sense, GLP-1, restaurant scanning, onboarding and widgets; 500+ commits in a shared codebase.'],
     },
     {
-      name: 'Algorithmic Trading Toolkit',
-      stack: 'Python · Pandas · REST APIs',
-      bullets: [
-        'Vectorised backtesting over historical OHLCV; every strategy reports drawdown, exposure and hit rate.',
-        'Broker and data APIs wrapped behind one typed interface; scheduled jobs with alerting.',
-      ],
+      name: 'Phoenix Bridge — payroll orchestration',
+      stack: 'Laravel · React · TypeScript',
+      bullets: ['Validation and simulation of country payroll files, variable-pay mapping and role-based access.'],
     },
     {
-      name: 'Drivable 3D Portfolio',
-      stack: 'TypeScript · React Three Fiber · Rapier',
-      link: '99karan.github.io',
-      bullets: [
-        'Open-world island with car, motorbike, plane, helicopter and boat — each with its own physics model.',
-        'Procedural terrain, water shader, synthesised engine audio, touch controls and adaptive quality tiers.',
-      ],
+      name: 'AI Workforce — sales agents',
+      stack: 'Laravel · React · OpenRouter',
+      bullets: ['Built most of it: lead search, outreach, reply handling, meeting booking and tests.'],
+    },
+    {
+      name: 'Stock Explorer (live)',
+      stack: 'FastAPI · React · Capacitor',
+      link: 'stockai.phxintel.com',
+      bullets: ['Multi-source stock scoring with an AI analyst team and paper trading, on web and Android.'],
+    },
+    {
+      name: 'Bidmark — tender discovery',
+      stack: 'Laravel · Laravel AI',
+      bullets: ['Go / No-Go workflow by role, RFP intake from documents, AI usage limits and spend reporting.'],
+    },
+    {
+      name: 'Apex — payroll analytics',
+      stack: 'React · TypeScript · Laravel',
+      bullets: ['Roles and country access, password flows and account sync with Phoenix Bridge.'],
     },
   ] satisfies ResumeProject[],
   skills: [
-    { group: 'Mobile', items: ['Flutter', 'Dart', 'Riverpod', 'MVVM', 'Firebase'] },
-    { group: 'Backend & data', items: ['REST APIs', 'Python', 'Pandas', 'Automation'] },
-    { group: 'Web & 3D', items: ['TypeScript', 'React', 'Three.js', 'WebGL / GLSL'] },
-    { group: 'Foundations', items: ['C++', 'Data structures', 'Git', 'CI builds'] },
+    { group: 'Mobile', items: ['Flutter', 'Dart', 'Riverpod', 'Swift', 'Kotlin', 'Firebase'] },
+    { group: 'Web & backend', items: ['React', 'TypeScript', 'Laravel', 'PHP', 'Python', 'FastAPI', 'SQL'] },
+    { group: 'Design', items: ['UI/UX', 'Design tokens', 'Motion', 'Accessibility'] },
+    { group: 'AI & tools', items: ['LLM agents', 'OpenRouter', 'Git', 'Automated tests'] },
   ],
   /** Add your degree here — the section only renders when this has entries. */
   education: [] as ResumeEducation[],
   strengths: [
-    'Ships end to end — from architecture to store release',
+    'Designs and builds: from the first flow to the store release',
     'Readable, testable code over clever code',
     'Cares about motion and the small details',
   ],

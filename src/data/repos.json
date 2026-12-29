@@ -1,24 +1,25 @@
 {
   "user": "99karan",
-  "fetchedAt": "2026-11-16T13:21:38.423Z",
+  "fetchedAt": "2026-12-29T05:46:22.169Z",
   "repos": [
     {
       "name": "99karan.github.io",
       "url": "https://github.com/99karan/99karan.github.io",
       "description": "My personal portfolio website showcasing my software development projects and resume",
-      "summary": "The portfolio is an island you explore. Drive a car, ride a motorbike, fly a plane or a helicopter, or take a speedboat out — every landmark is part of the portfolio:",
+      "summary": "/ is an editorial, dark (or light) one-page site: a particle field in the background, an x-ray lens that shows the \"spec\" under any text you hover, and a scan line that builds each block as it scrolls in.",
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 444075,
-        "CSS": 44541,
-        "HTML": 3220
+        "TypeScript": 532361,
+        "CSS": 74099,
+        "HTML": 5034,
+        "JavaScript": 3669
       },
       "stars": 0,
       "forks": 0,
-      "size": 345,
-      "commits": 8,
+      "size": 390,
+      "commits": 9,
       "fork": false,
-      "pushedAt": "2026-11-16T12:15:01Z",
+      "pushedAt": "2026-11-17T11:49:26Z",
       "createdAt": "2026-01-25T13:43:45Z",
       "homepage": "",
       "topics": []

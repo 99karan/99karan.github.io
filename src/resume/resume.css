@@ -141,7 +141,7 @@ h1 {
 }
 
 .summary {
-  margin: 4mm 0 4.5mm;
+  margin: 3.5mm 0 4mm;
   font-size: 9.8pt;
   line-height: 1.5;
   color: #2a3140;
@@ -166,11 +166,11 @@ h2 {
 }
 
 section + section {
-  margin-top: 4.5mm;
+  margin-top: 3.5mm;
 }
 
 .entry + .entry {
-  margin-top: 3mm;
+  margin-top: 2.2mm;
 }
 
 .entry__top {
@@ -198,7 +198,7 @@ h3 {
 }
 
 .entry ul {
-  margin-top: 1.2mm;
+  margin-top: 0.8mm;
   padding-left: 4mm;
 }
 
