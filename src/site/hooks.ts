@@ -48,7 +48,7 @@ export function useTheme(): [Theme, () => void] {
     if (next === 'light') root.dataset.theme = 'light';
     else delete root.dataset.theme;
     const meta = (n: string) => document.querySelector<HTMLMetaElement>(`meta[name="${n}"]`);
-    meta('theme-color')?.setAttribute('content', next === 'light' ? '#f2eee6' : '#06090b');
+    meta('theme-color')?.setAttribute('content', next === 'light' ? '#f7f7f9' : '#0f1117');
     meta('color-scheme')?.setAttribute('content', next);
     try {
       localStorage.setItem(THEME_KEY, next);

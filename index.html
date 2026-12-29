@@ -3,21 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="theme-color" content="#06090b" />
-    <title>Karan Prajapat — Software Engineer &amp; UI/UX Designer</title>
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f7f7f9" />
+    <title>Karan Prajapat — Software Engineer</title>
     <meta
       name="description"
-      content="Karan Prajapat designs and builds products: Flutter apps on the App Store and Google Play, web platforms and AI agents. Case-study briefs, design decisions and a city built from GitHub."
+      content="Karan Prajapat is a software engineer who makes mobile apps, websites and AI tools."
     />
     <meta name="author" content="Karan Prajapat" />
     <link rel="canonical" href="https://99karan.github.io/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://99karan.github.io/" />
-    <meta property="og:title" content="Karan Prajapat — Software Engineer &amp; UI/UX Designer" />
+    <meta property="og:title" content="Karan Prajapat — Software Engineer" />
     <meta
       property="og:description"
-      content="Published Flutter apps, web platforms and AI products, with the design decisions behind them."
+      content="Mobile apps, websites and AI tools I have built."
     />
     <meta property="og:image" content="./social-preview.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -26,19 +26,21 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://api.github.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Martian+Mono:wdth,wght@75..112.5,300..600&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Martian+Mono:wdth,wght@75..112.5,300..600&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
-    <!-- colour theme: dark by default, light once chosen with the toggle (applied before first paint) -->
+    <!-- colour theme: light by default, dark once chosen with the toggle (applied before first paint) -->
     <script>
       (function () {
         var t;
         try { t = localStorage.getItem('kp-theme'); } catch (e) {}
         var q = new URLSearchParams(location.search);
-        if (t === 'light' && !q.has('drive') && !q.has('classic')) {
+        var meta = function (n) { return document.querySelector('meta[name="' + n + '"]'); };
+        if (t !== 'dark' && !q.has('drive') && !q.has('classic')) {
           document.documentElement.dataset.theme = 'light';
-          document.querySelector('meta[name="theme-color"]').content = '#f2eee6';
-          document.querySelector('meta[name="color-scheme"]').content = 'light';
+        } else {
+          meta('theme-color').content = '#0f1117';
+          meta('color-scheme').content = 'dark';
         }
       })();
     </script>
@@ -47,10 +49,10 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Karan Prajapat",
-        "jobTitle": "Software Engineer and UI/UX Designer",
+        "jobTitle": "Software Engineer",
         "url": "https://99karan.github.io",
         "address": { "@type": "PostalAddress", "addressLocality": "Jodhpur", "addressRegion": "Rajasthan", "addressCountry": "IN" },
-        "knowsAbout": ["Flutter", "Dart", "iOS", "Android", "UI/UX Design", "React", "Laravel", "Python", "AI Agents", "Three.js"],
+        "knowsAbout": ["Flutter", "Dart", "iOS", "Android", "React", "Laravel", "Python", "AI Agents", "Three.js"],
         "sameAs": ["https://github.com/99karan", "https://www.linkedin.com/in/karan-prajapat-47a068175"]
       }
     </script>
@@ -58,12 +60,12 @@
   <body>
     <div id="root"></div>
     <noscript>
-      <div style="padding:48px;font-family:system-ui;color:#ece7dc;background:#06090b;min-height:100vh">
+      <div style="padding:48px;font-family:system-ui">
         <h1>Karan Prajapat</h1>
-        <p>Software engineer &amp; UI/UX designer. This site needs JavaScript for its motion and the Repo City.
-        <a href="./resume.html" style="color:#ff6a2b">Read the resume</a>,
-        see the code on <a href="https://github.com/99karan" style="color:#ff6a2b">GitHub</a>,
-        or reach me at karans99k@gmail.com.</p>
+        <p>Software engineer. Please turn on JavaScript to see this site, or
+        <a href="./resume.html">read my resume</a>,
+        see my code on <a href="https://github.com/99karan">GitHub</a>,
+        or email karans99k@gmail.com.</p>
       </div>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>

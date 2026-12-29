@@ -1,5 +1,4 @@
 import { Component, lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { chapters } from '../content';
 import { fallback, GITHUB_USER, languageShares, loadRepos, relativeTime, stackLabel, langColor, type Repo } from '../github';
 import { finePointer, reduceMotion, useInView } from '../hooks';
 import { Xray } from '../Xray';
@@ -73,7 +72,6 @@ function LangBar({ repo }: { repo: Repo }) {
 
 function RepoCard({ b, onClose }: { b: Building; onClose: () => void }) {
   const r = b.repo;
-  const chapter = chapters.find((c) => c.repo === r.name);
   const text = r.description || r.summary || 'No description yet.';
   return (
     <div className="city-card" role="dialog" aria-label={r.name}>
@@ -111,11 +109,6 @@ function RepoCard({ b, onClose }: { b: Building; onClose: () => void }) {
         <a className="btn btn--solid btn--sm" href={r.url} target="_blank" rel="noreferrer">
           Open on GitHub ↗
         </a>
-        {chapter && (
-          <a className="btn btn--sm" href={`#${chapter.id}`}>
-            Read the case study
-          </a>
-        )}
         {r.homepage && (
           <a className="btn btn--sm" href={r.homepage} target="_blank" rel="noreferrer">
             Live ↗

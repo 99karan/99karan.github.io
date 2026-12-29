@@ -43,8 +43,8 @@ export interface Milestone {
 export const profile = {
   name: 'KARAN PRAJAPAT',
   firstName: 'Karan',
-  role: 'Software Engineer • UI/UX Designer',
-  tagline: 'Designing and building products across mobile, web and AI.',
+  role: 'Software Engineer',
+  tagline: 'I build apps and websites.',
   location: 'India — available worldwide',
   email: 'karans99k@gmail.com',
   resume: {
@@ -54,7 +54,7 @@ export const profile = {
   },
   about: {
     heading: 'WHO AM I?',
-    body: "I'm a software engineer and UI/UX designer. I ship Flutter apps to both stores, build the web platforms behind business workflows, and put AI agents to work.",
+    body: "I'm a software engineer. I work at Maxaix, where I make mobile apps, websites and AI tools. Before that, I worked at Web3creation and Next Big Technology.",
     secondary:
       'I care about the small details — motion that feels right, architecture that stays readable, and interfaces that respect the person using them.',
   },
@@ -67,7 +67,7 @@ export const profile = {
 export const stats = [
   { value: '2+', label: 'Years Experience', note: 'Shipping production Flutter' },
   { value: '3', label: 'Apps Published', note: 'Kai family, on the stores' },
-  { value: 'UI→API', label: 'End To End', note: 'Design, app, backend' },
+  { value: 'UI→API', label: 'End To End', note: 'Screens, app, backend' },
   { value: '∞', label: 'Always Learning', note: 'Backend, 3D, systems' },
 ] as const;
 
@@ -81,7 +81,7 @@ export const navigation: { id: SectionId; label: string; index: string }[] = [
 
 export const skills: Skill[] = [
   { name: 'Flutter', detail: 'Cross-platform apps shipped to both stores', ring: 0, accent: '#66e0c0' },
-  { name: 'UI/UX', detail: 'Clear flows, honest states, less on screen', ring: 0, accent: '#ffb46a' },
+  { name: 'Dart', detail: 'The language behind my Flutter apps', ring: 0, accent: '#ffb46a' },
   { name: 'React', detail: 'Product front ends in TypeScript', ring: 0, accent: '#8ab6ff' },
   { name: 'Laravel', detail: 'APIs, roles and background jobs', ring: 1, accent: '#ffb46a' },
   { name: 'Python', detail: 'FastAPI services, data and trading tools', ring: 1, accent: '#8ab6ff' },
@@ -169,37 +169,27 @@ export const projects: Project[] = [
 export const milestones: Milestone[] = [
   {
     id: 'm1',
-    period: '2024 — NOW',
+    period: 'NOW',
     role: 'Software Engineer',
-    org: 'Product work',
-    detail: 'Flutter apps from design to store release, plus web platforms and AI agent products behind them.',
+    org: 'Maxaix',
+    detail: 'I make mobile apps, business websites and AI tools.',
     tags: ['Flutter', 'React', 'Laravel'],
   },
   {
     id: 'm2',
-    period: '2023 — 2024',
-    role: 'Software Developer',
-    org: 'Applications & APIs',
-    detail:
-      'Moved from feature work into architecture: MVVM structure, typed API layers, caching strategies and reusable UI systems.',
-    tags: ['Dart', 'REST APIs', 'MVVM'],
+    period: 'BEFORE',
+    role: 'Software Engineer',
+    org: 'Web3creation',
+    detail: 'I worked on many apps here, like Black Pen, RD Home Care and CI Car International.',
+    tags: ['Apps'],
   },
   {
     id: 'm3',
-    period: '2022 — 2023',
-    role: 'Foundations',
-    org: 'Systems & experiments',
-    detail:
-      'C++ and Python fundamentals, data structures, and the first mobile projects — where the habit of shipping started.',
-    tags: ['C++', 'Python', 'Git'],
-  },
-  {
-    id: 'm4',
-    period: 'ONGOING',
-    role: 'Always Learning',
-    org: 'AI · Design · 3D',
-    detail: 'Going deeper into AI agents, interface design and real-time 3D on the web.',
-    tags: ['AI Agents', 'UI/UX', 'Three.js'],
+    period: 'BEFORE',
+    role: 'Software Engineer',
+    org: 'Next Big Technology',
+    detail: 'I worked on PlusOnes and Peschef here.',
+    tags: ['Apps'],
   },
 ];
 
@@ -247,82 +237,79 @@ export interface ResumeEducation {
  * Keep it to what fits on one A4 page.
  */
 export const resume = {
-  headline: 'Software Engineer · UI/UX Designer',
+  headline: 'Software Engineer',
   website: 'https://99karan.github.io',
   summary:
-    'Software engineer and UI/UX designer with 2+ years building products end to end. I ship Flutter apps to the App Store and Google Play, build web platforms in React, Laravel and Python, and put AI agents into real workflows. I design the interface and write the code behind it, favouring plain language, honest empty states and less on screen.',
+    'Software engineer with 2+ years of experience. I build mobile apps, websites and AI tools. My apps are on the App Store and Google Play.',
   experience: [
     {
       role: 'Software Engineer',
-      org: 'Product work',
-      period: '2024 — Present',
+      org: 'Maxaix',
+      period: 'Present',
       bullets: [
-        'Build features across three published Flutter apps (Kai, Kai Her, Kai Thrive), with home-screen widgets in Swift and Kotlin.',
-        'Build payroll platforms in React and Laravel: file intake, simulation, roles, multi-company access and notifications.',
-        'Build AI products: sales agents with approval gates and spend caps, tender discovery, and stock research.',
-        'Design the flows and interface states, then test and release them.',
+        'Work on the Kai health apps in Flutter, including home-screen widgets for iPhone and Android.',
+        'Build payroll platforms with React and Laravel: file checks, user roles and dashboards.',
+        'Build AI tools for sales, finding projects and stock research.',
+        'Work on SendMePls, the shopping, parcel and ride apps, and their runner app.',
       ],
     },
     {
-      role: 'Software Developer',
-      org: 'Applications & APIs',
-      period: '2023 — 2024',
-      bullets: [
-        'Moved from feature work into architecture: introduced MVVM structure, typed API layers and caching strategies.',
-        'Built a reusable UI component system and custom motion shared across screens and apps.',
-      ],
+      role: 'Software Engineer',
+      org: 'Web3creation',
+      period: 'Previous',
+      bullets: ['Worked on many apps, including Black Pen and Black Pen Advocates, RD Home Care and RD Tech Team, and CI Car International.'],
     },
     {
-      role: 'Foundations',
-      org: 'Systems & experiments',
-      period: '2022 — 2023',
-      bullets: ['C++ and Python fundamentals, data structures and algorithms — and the first shipped mobile projects.'],
+      role: 'Software Engineer',
+      org: 'Next Big Technology (NBT)',
+      period: 'Previous',
+      bullets: ['Worked on PlusOnes, an activity partner app, and Peschef, a food ordering app.'],
     },
   ] satisfies ResumeRole[],
   projects: [
     {
-      name: 'Kai — nutrition and wellness apps',
-      stack: 'Flutter · Riverpod · Swift · Kotlin',
-      bullets: ['Cycle Sense, GLP-1, restaurant scanning, onboarding and widgets; 500+ commits in a shared codebase.'],
+      name: 'Kai health apps',
+      stack: 'Flutter · Swift · Kotlin',
+      bullets: ['Cycle tracking, GLP-1 support, restaurant and menu screens, sign-up screens and widgets.'],
     },
     {
-      name: 'Phoenix Bridge — payroll orchestration',
+      name: 'SendMePls (live)',
+      stack: 'Mobile apps',
+      bullets: ['Shopping, parcel delivery and ride apps for customers and runners, on both stores.'],
+    },
+    {
+      name: 'Phoenix Bridge (payroll platform)',
       stack: 'Laravel · React · TypeScript',
-      bullets: ['Validation and simulation of country payroll files, variable-pay mapping and role-based access.'],
+      bullets: ['File upload and checks, company and user settings, notifications and dashboards.'],
     },
     {
-      name: 'AI Workforce — sales agents',
-      stack: 'Laravel · React · OpenRouter',
-      bullets: ['Built most of it: lead search, outreach, reply handling, meeting booking and tests.'],
+      name: 'AI Workforce (AI sales assistant)',
+      stack: 'Laravel · React · AI',
+      bullets: ['Built most of the app: finding leads, emails, replies and meeting booking.'],
     },
     {
       name: 'Stock Explorer (live)',
-      stack: 'FastAPI · React · Capacitor',
+      stack: 'Python · React',
       link: 'stockai.phxintel.com',
-      bullets: ['Multi-source stock scoring with an AI analyst team and paper trading, on web and Android.'],
+      bullets: ['Stock research with Buy, Hold or Sell answers and practice trading, on web and Android.'],
     },
     {
-      name: 'Bidmark — tender discovery',
-      stack: 'Laravel · Laravel AI',
-      bullets: ['Go / No-Go workflow by role, RFP intake from documents, AI usage limits and spend reporting.'],
+      name: 'Bidmark (project finder)',
+      stack: 'Laravel · AI',
+      bullets: ['Decision flow, project document upload, user management and AI limits.'],
     },
     {
-      name: 'Apex — payroll analytics',
-      stack: 'React · TypeScript · Laravel',
-      bullets: ['Roles and country access, password flows and account sync with Phoenix Bridge.'],
+      name: 'Apex (payroll reports)',
+      stack: 'React · Laravel',
+      bullets: ['User roles, country access, password screens and linked accounts.'],
     },
   ] satisfies ResumeProject[],
   skills: [
-    { group: 'Mobile', items: ['Flutter', 'Dart', 'Riverpod', 'Swift', 'Kotlin', 'Firebase'] },
-    { group: 'Web & backend', items: ['React', 'TypeScript', 'Laravel', 'PHP', 'Python', 'FastAPI', 'SQL'] },
-    { group: 'Design', items: ['UI/UX', 'Design tokens', 'Motion', 'Accessibility'] },
-    { group: 'AI & tools', items: ['LLM agents', 'OpenRouter', 'Git', 'Automated tests'] },
+    { group: 'Mobile apps', items: ['Flutter', 'Dart', 'Swift', 'Kotlin', 'Firebase'] },
+    { group: 'Websites', items: ['React', 'TypeScript', 'Tailwind', 'WordPress'] },
+    { group: 'Server', items: ['Laravel', 'PHP', 'Python', 'FastAPI', 'SQL'] },
   ],
   /** Add your degree here — the section only renders when this has entries. */
   education: [] as ResumeEducation[],
-  strengths: [
-    'Designs and builds: from the first flow to the store release',
-    'Readable, testable code over clever code',
-    'Cares about motion and the small details',
-  ],
+  strengths: ['I build and test', 'Simple, clear screens', 'I care about small details'],
 };

@@ -1,32 +1,30 @@
 # Karan Prajapat — Portfolio
 
-## The main site and the Repo City
+## The home page
 
-`/` is an editorial, dark (or light) one-page site: a particle field in the
-background, an x-ray lens that shows the "spec" under any text you hover, and a
-scan line that builds each block as it scrolls in.
+`/` is a simple page: who I am, my work at Maxaix, experience, my own projects,
+skills and contact. Light by default with a dark switch.
 
-Its centrepiece is the **Repo City**: every public GitHub repo is a building.
+- Words and project lists live in [`src/home/data.ts`](src/home/data.ts). Add
+  Web3creation apps to `web3Work` there.
+- Screenshots are in `public/projects/`. Private products use the drawings in
+  `src/home/Art.tsx`; keep internal details out.
+
+## The Repo City (`/?city`)
+
+Every public GitHub repo is a building.
 
 | Building | Comes from |
 | --- | --- |
 | Floors | Commits (one floor per commit) |
-| Setbacks (up to 3 tiers) | Top languages, bottom to top; each tier as tall as its share of the code |
+| Setbacks (up to 3 tiers) | Top languages, bottom to top |
 | Colour | Language (GitHub's linguist colours) |
 | Footprint | Code size (log scale) |
 | Blinking beacon | Pushed in the last 45 days |
 | Dashed ring | Fork |
 
-Flutter platform scaffolding (CMake, C, Ruby, Obj-C, the HTML shell) is left
-out of a Flutter repo's tiers, so a young app reads as Dart, not CMake.
-
-- Live data comes from the GitHub API in the browser (cached an hour).
-- `npm run repos` writes `src/data/repos.json`, the fallback snapshot (and the
-  source of README summaries). CI runs it before every build, and the deploy
-  workflow rebuilds daily so new repos and commits appear on their own.
-- Copy lives in `src/site/content.ts`; the city in `src/site/city/`.
-- Product briefs and design decisions live in `src/site/products.ts`. Most of those
-  products have private code, so keep client names and internal details out.
+`npm run repos` writes `src/data/repos.json`, the fallback snapshot. CI runs it
+before every build, and the deploy workflow rebuilds daily.
 
 ## The drivable island (`/?drive`)
 
@@ -50,7 +48,8 @@ boat) and progress is saved in `localStorage`. There is also a bowling alley,
 a day/night cycle (**N**), synthesised engine audio, fast travel (**Places**),
 touch controls on phones and gamepad support.
 
-- `/` — the main site with the Repo City (default)
+- `/` — the home page (default)
+- `/?city` — the Repo City
 - `/?drive` — the island
 - `/?classic` — the original scroll-driven portfolio, unchanged
 - `/resume.html` — the printable one-page resume
